@@ -1,7 +1,7 @@
 {
-  "version": "1.1.7",
-  "code": 13,
+  "version": "1.1.9",
+  "code": 15,
   "notes": "정식 출시! 영상 편집이 다듬기부터 완성까지 5단계로 쉬워지고, 영상에도 스티커를 붙여요. 자동으로 만들기에 벨로시티·포토덤프·숏 스토리·드롭 스타일이 생겼고, 4K·8K 영상도 끊김 없이 미리봐요.",
   "url": "https://play.google.com/store/apps/details?id=com.hoftlab.gifmaker",
-  "min_version": "1.1.6"
+  "min_version": "1.1.9"
 }
