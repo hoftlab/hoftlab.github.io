@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다시맑음 · hoftlab</title>
+<meta name="description" content="달빛 달력에 하루를 남기고 나만의 정원을 가꿔요. Android 금주·절주 기록 앱 다시맑음과 비공개 테스트 참여 안내.">
+<link rel="canonical" href="https://hoftlab.github.io/clearagain/">
+<link rel="icon" href="img/icon.png" type="image/png">
+<meta property="og:title" content="다시맑음">
+<meta property="og:description" content="달빛 달력에 오늘을 남겨요. 금주와 절주, 내 속도로.">
+<meta property="og:url" content="https://hoftlab.github.io/clearagain/">
+<meta property="og:image" content="https://hoftlab.github.io/clearagain/img/feature.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { color-scheme:light dark; --bg:#f8f4fc; --surface:#fff; --ink:#261d32; --muted:#62566d; --line:#e5dcec; --accent:#684589; --on-accent:#fff; }
+  @media (prefers-color-scheme:dark) { :root { --bg:#191322; --surface:#241b30; --ink:#f2e9fa; --muted:#cbbdd7; --line:#473652; --accent:#dfc1f7; --on-accent:#261633; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.7 system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif; word-break:keep-all; overflow-wrap:anywhere; }
+  .wrap { width:min(100% - 2.5rem, 62rem); margin-inline:auto; }
+  a { color:var(--accent); text-underline-offset:.18em; }
+  a:focus-visible, button:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+  header { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1.1rem 0; border-bottom:1px solid var(--line); }
+  .logo { color:var(--ink); font-size:1.2rem; font-weight:800; text-decoration:none; }
+  .language { min-height:44px; padding:0 .9rem; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--ink); cursor:pointer; font:inherit; }
+  .hero { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1.35fr); align-items:center; gap:clamp(1.5rem, 4vw, 3rem); padding:clamp(2rem, 6vw, 4rem) 0; }
+  .icon { display:block; border-radius:1rem; }
+  h1, h2, h3 { line-height:1.3; letter-spacing:-.025em; }
+  h1 { margin:.8rem 0 .45rem; font-size:clamp(2.2rem, 6vw, 4rem); }
+  h2 { margin:0 0 .6rem; font-size:clamp(1.4rem, 3vw, 1.9rem); }
+  h3, p { margin:0; }
+  p { color:var(--muted); }
+  .cover { display:block; width:100%; height:auto; border-radius:1.25rem; }
+  .features { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:1rem; }
+  .features article, .test { padding:clamp(1rem, 3vw, 1.65rem); border:1px solid var(--line); border-radius:1.25rem; background:var(--surface); }
+  .features h3 { margin-bottom:.5rem; }
+  .test { margin-top:1.25rem; }
+  .actions { display:flex; flex-wrap:wrap; gap:.65rem; margin-top:1rem; }
+  .button { display:inline-flex; align-items:center; min-height:44px; padding:.45rem .9rem; border:1px solid var(--line); border-radius:.7rem; font-weight:650; text-decoration:none; }
+  .primary { background:var(--accent); color:var(--on-accent); border-color:var(--accent); }
+  footer { display:flex; flex-wrap:wrap; gap:.6rem 1.25rem; margin:2.5rem 0 1.5rem; padding:1rem 0; border-top:1px solid var(--line); }
+  html:not([lang="en"]) [data-en], html[lang="en"] [data-ko] { display:none !important; }
+  @media (max-width:720px) { .hero, .features { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="../">hoftlab</a>
+    <button class="language" id="language" type="button" aria-label="Switch to English">EN</button>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <img class="icon" src="img/icon.png" alt="" width="64" height="64">
+        <h1 id="title">다시맑음</h1>
+        <p data-ko>달빛 달력에 하루를 남겨요. 금주와 절주, 내게 맞는 목표로 시작하고 한 주의 변화를 돌아봐요.</p>
+        <p data-en>Log your day in a moonlight calendar. Choose to drink less or go alcohol-free at your own pace, and reflect on your week. The app is in Korean.</p>
+        <div class="actions"><a class="button primary" href="#join"><span data-ko>비공개 테스트 안내</span><span data-en>Closed testing information</span></a></div>
+      </div>
+      <img class="cover" src="img/feature.webp" width="1024" height="500" alt="다시맑음의 달빛 달력과 내 정원" data-alt-en="The moonlight calendar and garden in 다시맑음" data-alt-ko="다시맑음의 달빛 달력과 내 정원">
+    </section>
+    <section aria-labelledby="features">
+      <h2 id="features"><span data-ko>다시맑음에서 할 수 있어요</span><span data-en>What you can do</span></h2>
+      <div class="features">
+        <article>
+          <h3><span data-ko>달력에 하루 남기기</span><span data-en>Log your day</span></h3>
+          <p data-ko>마셨는지 표시하고, 원하면 음주량도 남겨요. 지난 기록과 주간 변화를 달력에서 살펴봐요.</p>
+          <p data-en>Log whether you drank, and add the amount if you wish. Look back at previous entries and changes over the week.</p>
+        </article>
+        <article>
+          <h3><span data-ko>나만의 정원 가꾸기</span><span data-en>Tend your garden</span></h3>
+          <p data-ko>기록을 쌓으며 꽃과 소품을 골라 내 정원을 꾸며요.</p>
+          <p data-en>Choose flowers and decorations for your garden as you build up entries.</p>
+        </article>
+        <article>
+          <h3><span data-ko>술자리 전 계획하기</span><span data-en>Plan before going out</span></h3>
+          <p data-ko>마시지 않기나 내가 정한 양을 미리 적고, 필요할 때 꺼낼 말을 준비해요.</p>
+          <p data-en>Decide whether to skip drinking or set your own limit, and prepare what you want to say.</p>
+        </article>
+      </div>
+    </section>
+    <section class="test" id="join" aria-labelledby="join-title">
+      <h2 id="join-title"><span data-ko>Android 비공개 테스트</span><span data-en>Android closed testing</span></h2>
+      <p data-ko>대한민국에서 비공개 테스트를 진행 중이에요. 테스터 그룹에 가입한 뒤 같은 Google 계정으로 Google Play에서 테스트에 참여해 주세요.</p>
+      <p data-en>The closed test is available in South Korea. Join the tester group, then opt in through Google Play with the same Google account.</p>
+      <div class="actions">
+        <a class="button primary" href="https://groups.google.com/g/testers-community"><span data-ko>테스터 그룹 가입</span><span data-en>Join the tester group</span></a>
+        <a class="button" href="https://play.google.com/apps/testing/com.hoftlab.clearagain"><span data-ko>Google Play 테스트 참여</span><span data-en>Opt in on Google Play</span></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="../"><span data-ko>모든 앱</span><span data-en>All apps</span></a>
+    <a href="privacy.html"><span data-ko>개인정보처리방침</span><span data-en>Privacy policy</span></a>
+    <a href="support.html"><span data-ko>지원 및 문의</span><span data-en>Support</span></a>
+  </footer>
+</div>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var button = document.getElementById('language');
+    function set(language) {
+      root.lang = language;
+      button.textContent = language === 'ko' ? 'EN' : '한국어';
+      button.setAttribute('aria-label', language === 'ko' ? 'Switch to English' : '한국어로 보기');
+      document.querySelectorAll('[data-alt-en]').forEach(function (image) {
+        image.alt = image.getAttribute('data-alt-' + language);
+      });
+      try { localStorage.setItem('lang', language); } catch (e) {}
+    }
+    var saved;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    set(saved === 'ko' || saved === 'en' ? saved : ((navigator.language || 'ko').toLowerCase().startsWith('ko') ? 'ko' : 'en'));
+    button.addEventListener('click', function () { set(root.lang === 'ko' ? 'en' : 'ko'); });
+  })();
+</script>
+</body>
+</html>
