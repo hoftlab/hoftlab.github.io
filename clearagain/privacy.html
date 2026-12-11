@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다시맑음 개인정보처리방침</title>
+<link rel="canonical" href="https://hoftlab.github.io/clearagain/privacy.html">
+<style>
+:root { color-scheme: light dark; --background: #faf7fc; --surface: #fff; --text: #241a30; --muted: #5d5266; --line: #e8dfee; --link: #653e8a; }
+@media (prefers-color-scheme: dark) { :root { --background: #1d1525; --surface: #2b2133; --text: #f2e8f7; --muted: #d0c3d9; --line: #463852; --link: #e0baf8; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--background); color: var(--text); font: 1rem/1.74 system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+main { width: min(100% - 2rem, 49rem); margin: 2rem auto; padding: clamp(1rem, 5vw, 2.75rem); background: var(--surface); border: 1px solid var(--line); border-radius: 1.25rem; }
+h1 { line-height: 1.2; margin: .35rem 0 .9rem; font-size: clamp(1.85rem, 5vw, 2.75rem); letter-spacing: -.035em; }
+h2 { margin: 1.8rem 0 .55rem; font-size: 1.17rem; }
+p, ul { margin: .55rem 0; }
+ul { padding-left: 1.25rem; }
+a { color: var(--link); text-underline-offset: .18em; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.brand { font-weight: 650; }
+.meta { color: var(--muted); }
+footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="brand">다시맑음</p>
+<h1>개인정보처리방침</h1>
+<p class="meta">운영자 HoftLab · 첫 안드로이드 버전 배포일부터 적용</p>
+<p>다시맑음은 계정 없이 쓸 수 있는 절주·금주 습관 기록 앱입니다. 기록은 기기 안에 보관하며, 공지 알림과 광고에 필요한 정보는 각각 아래와 같이 처리합니다.</p>
+</header>
+<section><h2>1. 기기에서 처리하는 정보</h2>
+<p>사용자가 입력한 시작일·기록 기준 시간대, 날짜별 음주 여부·음주량·지출, 목표, 내 이유, 술자리 계획과 거절 문장을 저장합니다. 정원 꾸미기, 알림 시각, 광고 관련 선택과 변경 일시도 기기에 저장합니다. 이 정보로 달력, 주간·누적 통계, 예상 절약액, 정원과 선택한 알림을 표시합니다.</p>
+<p>음주 기록·목표·계획·내 이유는 기기에서만 처리합니다. 문의를 위해 사용자가 직접 보낸 정보는 문의 처리에만 사용합니다. 전화 또는 문자를 누르면 이 기기의 전화 또는 문자 앱으로 연결되며 전송 여부는 사용자가 결정합니다.</p>
+</section>
+<section><h2>2. 공지 알림과 Google Firebase</h2>
+<p>공지 푸시가 포함된 버전에서는 Android 알림을 허용한 기기에 공지를 보냅니다. 앱이 허용 상태를 확인하면 Google Firebase Cloud Messaging과 Firebase Installations가 앱 설치 식별자, 알림 등록 토큰, 공지 구독 상태, 앱·운영체제·SDK 버전 등 요청 정보를 처리합니다. 알림 등록과 전달에 필요한 정보입니다.</p>
+<p>휴대전화 설정에서 다시맑음 알림을 끄면 공지와 기기 예약 알림이 표시되지 않습니다. 앱을 다시 열면 앱이 권한 변경을 확인합니다. 앱에서 모든 데이터를 삭제하면 기존 Firebase 등록과 설치 식별자 삭제를 요청합니다. 연결이 끊겨 Google에 요청을 전달하지 못한 경우 앱이 이후 연결 가능한 때 다시 시도합니다. Google의 설치 식별자 삭제 처리에는 최대 180일이 걸릴 수 있습니다.</p>
+<p>일일 기록, 주간 요약, 이정표, 개인 일정 등 예약 알림은 기기에서 계산합니다. 광고성 푸시가 제공되는 버전에서는 별도 동의한 경우에만 받을 수 있습니다. 앱의 알림 설정에서 그 동의를 철회할 수 있습니다.</p>
+<ul><li><a href="https://firebase.google.com/support/privacy/">Firebase 개인정보 보호 및 보안</a></li><li><a href="https://firebase.google.com/support/privacy/dpo">Firebase 개인정보 문의</a></li></ul>
+</section>
+<section><h2>3. 광고와 맞춤 광고 선택</h2>
+<p>광고가 포함된 버전에서는 달력·내 변화·설정 화면에 Google AdMob 배너를 표시할 수 있습니다. Google Mobile Ads SDK는 광고 제공·측정·부정 이용 방지 등을 위해 광고 ID 등 기기 식별자, IP 주소와 이를 바탕으로 추정한 대략적인 위치, 앱 시작·탭·광고 이용과 같은 상호작용 정보, 성능 및 오류 진단 정보를 처리할 수 있습니다.</p>
+<p>광고는 기본적으로 비개인화되며, 광고 설정에서 별도로 동의할 때에만 맞춤 광고를 요청합니다. 동의하면 Google이 보유한 광고 프로필이 쓰일 수 있습니다. 앱의 광고 설정에서 동의를 언제든 철회할 수 있으며, 이후 비개인화 광고를 요청합니다. 앱은 광고 요청에 음주 기록·목표·계획·내 이유를 포함하지 않습니다.</p>
+<ul><li><a href="https://policies.google.com/technologies/ads?hl=ko">Google 광고·개인정보 안내</a></li><li><a href="https://myadcenter.google.com/">Google의 광고 설정</a></li></ul>
+</section>
+<section><h2>4. 외부 처리와 국외 처리</h2>
+<p>공지 전달에 필요한 정보는 Firebase를 제공하는 Google에, 광고에 필요한 정보는 AdMob을 제공하는 Google에 전달됩니다. 앱이 알림 등록이나 광고를 요청할 때 인터넷을 통해 전달되며, Google LLC 또는 관련 Google 법인이 미국 등 Google의 서버가 운영되는 국가에서 처리할 수 있습니다.</p>
+<p>Firebase는 공지 등록·전달을 위해, AdMob은 광고 제공·측정·부정 이용 방지와 동의에 따른 맞춤 광고를 위해 이 정보를 사용합니다. Google의 보유 기간은 처리 목적과 Google 정책에 따릅니다. 공지에 필요한 처리 중단은 기기 알림 해제로, 맞춤 광고 중단은 앱의 광고 설정에서 선택할 수 있습니다. 맞춤 광고를 철회하면 비개인화 광고가 표시될 수 있습니다.</p>
+<p>별도로 연락을 주신 경우 HoftLab은 답변에 필요한 이메일 주소와 문의 내용을 확인합니다. 문의 처리에 필요하지 않은 정보의 전송은 삼가 주세요.</p>
+<ul><li><a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침과 문의</a></li><li><a href="https://policies.google.com/technologies/retention?hl=ko">Google 데이터 보유 안내</a></li></ul>
+</section>
+<section><h2>5. 보관 기간, 백업과 삭제</h2>
+<p>기록과 선택은 사용자가 앱 데이터 삭제나 제거를 할 때까지 이 기기의 앱 전용 저장소에 보관합니다. Android 자동 클라우드 백업에서 앱 기록을 제외합니다. Android 기능과 제조사가 지원하는 경우 휴대전화 간 직접 이전이 가능합니다.</p>
+<p>설정의 [데이터]에서 JSON 백업 파일이나 보기용 CSV 파일을 저장할 수 있습니다. 파일은 평문으로 저장되므로 보관 장소와 공유 대상을 선택할 때 주의해 주세요. 사용자가 선택한 저장 위치나 서비스에서 파일을 별도로 보관할 수 있습니다. 다음 기기의 첫 화면이나 설정의 [데이터]에서 JSON 백업을 복원할 수 있습니다.</p>
+<p>[설정 → 데이터 → 모든 데이터 삭제]를 선택하면 이 기기의 기록·계획·정원·앱 설정과 예약 알림을 지웁니다. 이전에 내보낸 파일과 다른 기기에 옮긴 사본은 저장한 곳에서 직접 삭제할 수 있습니다. 이메일 문의는 답변과 후속 처리를 마친 뒤 더 이상 필요하지 않을 때 삭제합니다. 법령에 따른 보관 의무가 있는 경우에는 해당 기간에 한해 별도로 보관합니다.</p>
+</section>
+<section><h2>6. 권리 행사와 문의</h2>
+<p>날짜별 기록은 달력에서 열람·정정·삭제할 수 있고, 전체 기록은 설정의 [데이터]에서 제공하는 방법으로 관리할 수 있습니다. 사용자의 기기에만 있는 기록은 운영자가 원격에서 열람하거나 삭제할 수 없습니다.</p>
+<p>열람·정정·삭제·처리정지 등 개인정보 관련 요청은 HoftLab 개인정보 담당자에게 이메일로 접수할 수 있습니다. 안내나 조치에 필요한 범위에서만 본인 확인 정보를 요청할 수 있습니다.</p>
+<p>다시맑음은 음주 습관을 관리하는 성인을 위한 앱입니다. 방침이 바뀌면 이 페이지에서 변경 내용과 적용 시점을 안내합니다.</p>
+</section>
+<footer><a href="mailto:hoftlab@gmail.com">hoftlab@gmail.com</a> · <a href="https://hoftlab.github.io/clearagain/support.html">지원 및 문의</a></footer>
+</main>
+</body>
+</html>
