@@ -1,7 +1,7 @@
 {
   "version": "1.1.14",
   "code": 20,
-  "notes": "'광고 보고 워터마크 없애기'를 누르면 기다림 없이 광고가 바로 시작돼요.",
+  "notes": "워터마크 제거 광고를 기다리는 동안 취소하거나, 로고를 유지한 채 바로 저장할 수 있어요.",
   "url": "https://play.google.com/store/apps/details?id=com.hoftlab.gifmaker",
   "min_version": "1.1.14"
 }
